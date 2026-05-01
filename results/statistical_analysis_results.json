@@ -1,0 +1,101 @@
+{
+  "t_tests": {
+    "Optimized GB vs Original DL": {
+      "t_statistic": 39.345888738787984,
+      "p_value": 2.492791165155103e-06,
+      "mean_difference": 35.56543481337184,
+      "cohens_d": 25.201010191456486,
+      "significant": true
+    },
+    "Optimized GB vs Baseline GB": {
+      "t_statistic": 8.014454621360445,
+      "p_value": 0.0013148374635543359,
+      "mean_difference": 6.10896940699084,
+      "cohens_d": 5.668110095054915,
+      "significant": true
+    },
+    "Optimized RF vs Original DL": {
+      "t_statistic": 28.838371414357045,
+      "p_value": 8.605873218520104e-06,
+      "mean_difference": 31.467122939439633,
+      "cohens_d": 21.696919244543068,
+      "significant": true
+    }
+  },
+  "mcnemar_test": {
+    "contingency_table": [
+      [
+        351,
+        300
+      ],
+      [
+        18,
+        81
+      ]
+    ],
+    "only_gb_correct": 300,
+    "only_dl_correct": 18,
+    "p_value": 4.2132898895814115e-67,
+    "significant": true
+  },
+  "confidence_intervals": {
+    "original_dl": {
+      "mean": 49.33,
+      "ci_lower": 49.17909008414175,
+      "ci_upper": 52.41880536990273,
+      "std_error": 0.8553017406676198
+    },
+    "baseline_gb": {
+      "mean": 79.33,
+      "ci_lower": 78.99280728870056,
+      "ci_upper": 81.38550834275986,
+      "std_error": 0.6333207649178406
+    },
+    "optimized_rf": {
+      "mean": 82.93333333333332,
+      "ci_lower": 81.57629962010307,
+      "ci_upper": 82.77780501487281,
+      "std_error": 0.3113652216397921
+    },
+    "optimized_gb": {
+      "mean": 86.93333333333332,
+      "ci_lower": 85.89133798883037,
+      "ci_upper": 86.7579747336707,
+      "std_error": 0.23061489222807285
+    }
+  },
+  "effect_sizes": {
+    "Original DL vs Baseline GB": 5.252273413335915,
+    "Original DL vs Optimized RF": 6.727247638852196,
+    "Original DL vs Optimized GB": 7.501354700197003,
+    "Baseline GB vs Optimized RF": 1.0702277886979927,
+    "Baseline GB vs Optimized GB": 2.240767441060927,
+    "Optimized RF vs Optimized GB": 2.0412414523193156
+  },
+  "summary_table": [
+    {
+      "Method": "Original DL",
+      "Accuracy (%)": "49.33",
+      "95% CI (%)": "[49.18, 52.42]",
+      "Std Dev (%)": "6.80"
+    },
+    {
+      "Method": "Baseline GB",
+      "Accuracy (%)": "79.33",
+      "95% CI (%)": "[78.99, 81.39]",
+      "Std Dev (%)": "4.36"
+    },
+    {
+      "Method": "Optimized RF",
+      "Accuracy (%)": "82.93",
+      "95% CI (%)": "[81.58, 82.78]",
+      "Std Dev (%)": "1.91"
+    },
+    {
+      "Method": "Optimized GB",
+      "Accuracy (%)": "86.93",
+      "95% CI (%)": "[85.89, 86.76]",
+      "Std Dev (%)": "2.00"
+    }
+  ]
+}
